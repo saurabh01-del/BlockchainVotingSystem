@@ -1,0 +1,669 @@
+/* =====================================
+   GLOBAL
+===================================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Poppins",sans-serif;
+}
+
+.results-page{
+
+min-height:100vh;
+
+padding:40px;
+
+background:
+radial-gradient(circle at top left,#3c2d00 0%,transparent 35%),
+radial-gradient(circle at bottom right,#2a2100 0%,transparent 35%),
+linear-gradient(135deg,#090909,#111111,#181818);
+
+color:white;
+
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.results-header{
+
+text-align:center;
+
+margin-bottom:40px;
+
+}
+
+.results-header h1{
+
+font-size:42px;
+
+font-weight:700;
+
+color:#FFD700;
+
+margin-bottom:10px;
+
+}
+
+.results-header p{
+
+font-size:16px;
+
+color:#d6d6d6;
+
+}
+
+/* =====================================
+   LOADING
+===================================== */
+
+.loading-box{
+
+text-align:center;
+
+padding:70px;
+
+font-size:24px;
+
+color:#FFD700;
+
+}
+
+/* =====================================
+   SELECT
+===================================== */
+
+.election-select{
+
+display:flex;
+
+justify-content:center;
+
+margin-bottom:35px;
+
+}
+
+.election-select select{
+
+width:360px;
+
+padding:15px;
+
+background:#1c1c1c;
+
+border:1px solid rgba(255,215,0,.18);
+
+border-radius:12px;
+
+color:white;
+
+font-size:16px;
+
+outline:none;
+
+}
+
+.election-select select:focus{
+
+border-color:#FFD700;
+
+}
+
+/* =====================================
+   EMPTY
+===================================== */
+
+.empty-result{
+
+padding:70px;
+
+text-align:center;
+
+background:#1c1c1c;
+
+border:1px solid rgba(255,215,0,.18);
+
+border-radius:20px;
+
+}
+
+.empty-result h2{
+
+font-size:28px;
+
+color:#FFD700;
+
+}
+
+/* =====================================
+   WINNER CARD
+===================================== */
+
+.winner-card{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:32px;
+
+margin-bottom:35px;
+
+background:#1c1c1c;
+
+border:2px solid #FFD700;
+
+border-radius:22px;
+
+box-shadow:0 15px 35px rgba(255,215,0,.18);
+
+}
+
+.winner-left{
+
+display:flex;
+
+align-items:center;
+
+gap:25px;
+
+}
+
+.winner-icon{
+
+font-size:80px;
+
+color:#FFD700;
+
+}
+
+.winner-left h4{
+
+font-size:15px;
+
+letter-spacing:3px;
+
+margin-bottom:8px;
+
+color:#FFD700;
+
+}
+
+.winner-left h1{
+
+font-size:42px;
+
+margin-bottom:6px;
+
+color:#FFD700;
+
+}
+
+.winner-left p{
+
+font-size:20px;
+
+font-weight:600;
+
+color:white;
+
+margin-bottom:8px;
+
+}
+
+.winner-left span{
+
+display:inline-block;
+
+padding:8px 16px;
+
+border-radius:25px;
+
+background:#FFD700;
+
+color:#111;
+
+font-weight:700;
+
+}
+
+.winner-right{
+
+text-align:center;
+
+}
+
+.winner-right h2{
+
+font-size:55px;
+
+color:#FFD700;
+
+margin-bottom:5px;
+
+}
+
+.winner-right p{
+
+font-size:18px;
+
+color:#d6d6d6;
+
+}/* =====================================
+   STATS
+===================================== */
+
+.stats-grid{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+margin-bottom:35px;
+
+}
+
+.stat-card{
+
+background:#1c1c1c;
+
+border:1px solid rgba(255,215,0,.18);
+
+border-radius:18px;
+
+padding:28px;
+
+text-align:center;
+
+transition:.35s;
+
+box-shadow:0 12px 30px rgba(0,0,0,.35);
+
+}
+
+.stat-card:hover{
+
+transform:translateY(-8px);
+
+border-color:#FFD700;
+
+box-shadow:0 20px 40px rgba(255,215,0,.18);
+
+}
+
+.stat-icon{
+
+font-size:45px;
+
+margin-bottom:15px;
+
+color:#FFD700;
+
+}
+
+.stat-card h2{
+
+font-size:34px;
+
+margin-bottom:10px;
+
+color:#FFD700;
+
+font-weight:700;
+
+}
+
+.stat-card p{
+
+color:#d6d6d6;
+
+}
+
+/* =====================================
+   CANDIDATE RESULTS
+===================================== */
+
+.candidate-results{
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+.candidate-card-result{
+
+background:#1c1c1c;
+
+border:1px solid rgba(255,215,0,.18);
+
+border-radius:18px;
+
+padding:28px;
+
+transition:.35s;
+
+box-shadow:0 12px 30px rgba(0,0,0,.35);
+
+}
+
+.candidate-card-result:hover{
+
+transform:translateY(-8px);
+
+border-color:#FFD700;
+
+box-shadow:0 20px 40px rgba(255,215,0,.18);
+
+}
+
+/* =====================================
+   RANK COLORS
+===================================== */
+
+.gold{
+
+border-left:8px solid #FFD700;
+
+}
+
+.silver{
+
+border-left:8px solid #C0C0C0;
+
+}
+
+.bronze{
+
+border-left:8px solid #CD7F32;
+
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.candidate-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:20px;
+
+}
+
+.candidate-header h2{
+
+font-size:28px;
+
+margin-bottom:6px;
+
+color:#FFD700;
+
+}
+
+.candidate-header p{
+
+font-size:16px;
+
+color:#d6d6d6;
+
+}
+
+.vote-box{
+
+text-align:center;
+
+}
+
+.vote-box h2{
+
+font-size:34px;
+
+color:#FFD700;
+
+margin-bottom:5px;
+
+}
+
+.vote-box span{
+
+color:#d6d6d6;
+
+}
+
+/* =====================================
+   PROGRESS BAR
+===================================== */
+
+.progress{
+
+width:100%;
+
+height:14px;
+
+background:#111;
+
+border-radius:30px;
+
+overflow:hidden;
+
+margin:18px 0;
+
+border:1px solid rgba(255,215,0,.12);
+
+}
+
+.progress-fill{
+
+height:100%;
+
+background:linear-gradient(90deg,#FFD700,#C89B3C);
+
+border-radius:30px;
+
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.progress-info{
+
+display:flex;
+
+justify-content:space-between;
+
+font-size:15px;
+
+margin-bottom:15px;
+
+color:white;
+
+}
+
+.manifesto{
+
+color:#d6d6d6;
+
+line-height:1.7;
+
+}/* =====================================
+   SCROLLBAR
+===================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#C89B3C;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#FFD700;
+
+}
+
+/* =====================================
+   TEXT SELECTION
+===================================== */
+
+::selection{
+
+background:#FFD700;
+
+color:#111;
+
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media(max-width:1100px){
+
+.stats-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.results-page{
+
+padding:110px 20px 30px;
+
+}
+
+.results-header h1{
+
+font-size:30px;
+
+}
+
+.results-header p{
+
+font-size:15px;
+
+}
+
+.winner-card{
+
+flex-direction:column;
+
+text-align:center;
+
+gap:25px;
+
+}
+
+.winner-left{
+
+flex-direction:column;
+
+}
+
+.stats-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.candidate-header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:15px;
+
+}
+
+.vote-box{
+
+text-align:left;
+
+}
+
+.election-select select{
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.results-page{
+
+padding:100px 15px 20px;
+
+}
+
+.results-header h1{
+
+font-size:25px;
+
+}
+
+.results-header p{
+
+font-size:14px;
+
+}
+
+.winner-left h1{
+
+font-size:30px;
+
+}
+
+.winner-right h2{
+
+font-size:40px;
+
+}
+
+.candidate-header h2{
+
+font-size:22px;
+
+}
+
+.stat-card h2{
+
+font-size:28px;
+
+}
+
+}

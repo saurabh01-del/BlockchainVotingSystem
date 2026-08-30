@@ -1,0 +1,623 @@
+/* ======================================
+   GLOBAL
+====================================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+.upload-page{
+
+min-height:100vh;
+
+padding:40px;
+
+font-family:"Poppins",sans-serif;
+
+background:linear-gradient(135deg,#081c3d,#102542,#0b3d91);
+
+background-size:400% 400%;
+
+animation:bgMove 12s ease infinite;
+
+color:white;
+
+}
+
+@keyframes bgMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* ======================================
+   HEADER
+====================================== */
+
+.upload-header{
+
+text-align:center;
+
+margin-bottom:40px;
+
+}
+
+.upload-header h1{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:15px;
+
+font-size:42px;
+
+margin-bottom:12px;
+
+font-weight:700;
+
+}
+
+.upload-header p{
+
+color:#d8d8d8;
+
+font-size:17px;
+
+}
+
+/* ======================================
+   MAIN GRID
+====================================== */
+
+.upload-main-grid{
+
+display:grid;
+
+grid-template-columns:420px 1fr;
+
+gap:35px;
+
+align-items:flex-start;
+
+}
+
+/* ======================================
+   GLASS CARD
+====================================== */
+
+.glass-card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:20px;
+
+padding:30px;
+
+box-shadow:0 18px 40px rgba(0,0,0,.25);
+
+}
+
+/* ======================================
+   UPLOAD CARD
+====================================== */
+
+.upload-card{
+
+text-align:center;
+
+}
+
+.upload-icon{
+
+width:130px;
+
+height:130px;
+
+margin:auto;
+
+margin-bottom:25px;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:60px;
+
+background:linear-gradient(135deg,#0d6efd,#00b4ff);
+
+box-shadow:0 15px 35px rgba(13,110,253,.35);
+
+}
+
+.upload-card h2{
+
+font-size:28px;
+
+margin-bottom:10px;
+
+}
+
+.upload-card p{
+
+color:#d6d6d6;
+
+margin-bottom:25px;
+
+line-height:1.6;
+
+}
+
+/* ======================================
+   FILE INPUT
+====================================== */
+
+.upload-box{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+height:140px;
+
+border:3px dashed rgba(255,255,255,.35);
+
+border-radius:16px;
+
+cursor:pointer;
+
+transition:.35s;
+
+font-size:18px;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+background:rgba(255,255,255,.05);
+
+}
+
+.upload-box:hover{
+
+background:rgba(255,255,255,.10);
+
+border-color:#4da3ff;
+
+}
+
+.upload-box input{
+
+display:none;
+
+}
+
+/* ======================================
+   FILE PREVIEW
+====================================== */
+
+.selected-file{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:12px;
+
+padding:15px;
+
+margin-top:15px;
+
+margin-bottom:20px;
+
+border-radius:12px;
+
+background:rgba(255,255,255,.08);
+
+font-size:16px;
+
+}
+
+.selected-file svg{
+
+font-size:28px;
+
+color:#22c55e;
+
+}
+
+/* ======================================
+   BUTTON
+====================================== */
+
+.upload-btn{
+
+width:100%;
+
+padding:16px;
+
+border:none;
+
+border-radius:12px;
+
+font-size:17px;
+
+font-weight:bold;
+
+background:linear-gradient(135deg,#0d6efd,#00b4ff);
+
+color:white;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.upload-btn:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 12px 25px rgba(13,110,253,.35);
+
+}
+
+.upload-btn:disabled{
+
+opacity:.6;
+
+cursor:not-allowed;
+
+}/* ======================================
+   RIGHT PANEL
+====================================== */
+
+.right-section{
+
+display:flex;
+
+flex-direction:column;
+
+gap:30px;
+
+}
+
+/* ======================================
+   STATS GRID
+====================================== */
+
+.stats-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:20px;
+
+}
+
+.stat-card{
+
+text-align:center;
+
+transition:.35s;
+
+}
+
+.stat-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.stat-icon{
+
+font-size:48px;
+
+margin-bottom:15px;
+
+}
+
+.blue{
+
+color:#3b82f6;
+
+}
+
+.green{
+
+color:#22c55e;
+
+}
+
+.orange{
+
+color:#f59e0b;
+
+}
+
+.stat-card h2{
+
+font-size:34px;
+
+margin-bottom:8px;
+
+font-weight:700;
+
+}
+
+.stat-card p{
+
+color:#d8d8d8;
+
+font-size:15px;
+
+}
+
+/* ======================================
+   HISTORY CARD
+====================================== */
+
+.history-card{
+
+padding:25px;
+
+}
+
+.history-title{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+font-size:22px;
+
+margin-bottom:25px;
+
+}
+
+.history-title svg{
+
+color:#3b82f6;
+
+font-size:28px;
+
+}
+
+.empty-history{
+
+text-align:center;
+
+padding:40px;
+
+color:#cfcfcf;
+
+font-size:16px;
+
+}
+
+.history-item{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:15px 18px;
+
+margin-bottom:15px;
+
+border-radius:12px;
+
+background:rgba(255,255,255,.06);
+
+transition:.3s;
+
+}
+
+.history-item:hover{
+
+background:rgba(255,255,255,.12);
+
+transform:translateX(5px);
+
+}
+
+.history-item strong{
+
+display:block;
+
+font-size:16px;
+
+margin-bottom:5px;
+
+}
+
+.history-item p{
+
+font-size:13px;
+
+color:#cfcfcf;
+
+}
+
+.history-item span{
+
+background:#3b82f6;
+
+padding:8px 14px;
+
+border-radius:20px;
+
+font-size:14px;
+
+font-weight:600;
+
+}
+
+/* ======================================
+   SCROLLBAR
+====================================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#0b2447;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#3b82f6;
+
+border-radius:10px;
+
+}
+
+/* ======================================
+   RESPONSIVE
+====================================== */
+
+@media(max-width:1100px){
+
+.upload-main-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.stats-grid{
+
+grid-template-columns:repeat(3,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.upload-page{
+
+padding:20px;
+
+}
+
+.upload-header h1{
+
+font-size:30px;
+
+}
+
+.upload-header p{
+
+font-size:15px;
+
+}
+
+.upload-icon{
+
+width:100px;
+
+height:100px;
+
+font-size:45px;
+
+}
+
+.upload-box{
+
+height:110px;
+
+font-size:16px;
+
+}
+
+.stats-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.history-item{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:10px;
+
+}
+
+.history-item span{
+
+width:100%;
+
+text-align:center;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.upload-card{
+
+padding:20px;
+
+}
+
+.glass-card{
+
+padding:20px;
+
+}
+
+.upload-btn{
+
+font-size:15px;
+
+padding:14px;
+
+}
+
+.stat-card h2{
+
+font-size:28px;
+
+}
+
+}

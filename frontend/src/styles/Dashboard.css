@@ -1,0 +1,1212 @@
+/* =====================================================
+   GOOGLE FONT
+===================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+/* =====================================================
+   BODY
+===================================================== */
+
+body{
+
+    background:
+    radial-gradient(circle at top left,#2c2200 0%,transparent 40%),
+    radial-gradient(circle at bottom right,#3a2d00 0%,transparent 40%),
+    linear-gradient(135deg,#090909,#111111,#181818);
+
+    color:#ffffff;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+/* =====================================================
+   DASHBOARD CONTAINER
+===================================================== */
+
+.dashboard-container{
+
+    width:100%;
+
+    max-width:1500px;
+
+    margin:auto;
+
+    padding:120px 35px 40px;
+
+    position:relative;
+
+}
+
+/* =====================================================
+   BACKGROUND GLOW
+===================================================== */
+
+.dashboard-container::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:500px;
+
+    height:500px;
+
+    top:-180px;
+
+    left:-180px;
+
+    border-radius:50%;
+
+    background:#FFD700;
+
+    opacity:.08;
+
+    filter:blur(160px);
+
+    z-index:-2;
+
+}
+
+.dashboard-container::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:450px;
+
+    height:450px;
+
+    bottom:-150px;
+
+    right:-150px;
+
+    border-radius:50%;
+
+    background:#B8860B;
+
+    opacity:.08;
+
+    filter:blur(150px);
+
+    z-index:-2;
+
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.dashboard-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:25px 30px;
+
+    border-radius:20px;
+
+    background:#1b1b1b;
+
+    border:1px solid rgba(255,215,0,.25);
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.45);
+
+    margin-bottom:35px;
+
+}
+
+.dashboard-header h1{
+
+    color:#FFD700;
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+.dashboard-header p{
+
+    color:#c8c8c8;
+
+    margin-top:8px;
+
+    font-size:14px;
+
+}
+
+/* =====================================================
+   LOGOUT BUTTON
+===================================================== */
+
+.logout-btn{
+
+    border:none;
+
+    outline:none;
+
+    padding:14px 26px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:linear-gradient(135deg,#ff4444,#c40000);
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.logout-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+
+    0 12px 25px rgba(255,0,0,.35);
+
+}
+/* =====================================================
+   TOP SECTION
+===================================================== */
+
+.dashboard-top{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:30px;
+
+    margin-bottom:35px;
+
+}
+
+/* =====================================================
+   COMMON GLASS CARD
+===================================================== */
+
+.student-card,
+.blockchain-card{
+
+    background:#1d1d1d;
+
+    border:1px solid rgba(255,215,0,.18);
+
+    border-radius:22px;
+
+    padding:30px;
+
+    transition:.35s;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.35);
+
+}
+
+.student-card:hover,
+.blockchain-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:#FFD700;
+
+    box-shadow:
+    0 18px 40px rgba(255,215,0,.15);
+
+}
+
+/* =====================================================
+   STUDENT CARD
+===================================================== */
+
+.student-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:28px;
+
+}
+
+.student-avatar{
+
+    width:95px;
+
+    height:95px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:42px;
+
+    color:#111;
+
+    background:linear-gradient(135deg,#FFD700,#C89B3C);
+
+    box-shadow:
+    0 10px 30px rgba(255,215,0,.35);
+
+}
+
+.student-card h1{
+
+    font-size:34px;
+
+    color:#ffffff;
+
+    margin-bottom:10px;
+
+}
+
+.student-card h2{
+
+    font-size:18px;
+
+    color:#FFD700;
+
+    margin-bottom:8px;
+
+}
+
+.student-card p{
+
+    margin-top:10px;
+
+    color:#d7d7d7;
+
+    line-height:1.8;
+
+    font-size:15px;
+
+}
+
+.student-card strong{
+
+    color:#f5d76e;
+
+}
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.voted{
+
+    color:#39d98a;
+
+    font-weight:700;
+
+}
+
+.not-voted{
+
+    color:#FFD700;
+
+    font-weight:700;
+
+}
+
+/* =====================================================
+   BLOCKCHAIN CARD
+===================================================== */
+
+.blockchain-card h2{
+
+    color:#00D9FF;
+
+    font-size:28px;
+
+    margin-bottom:25px;
+
+}
+
+.chain-box{
+
+    background:#252525;
+
+    border:1px solid rgba(255,215,0,.15);
+
+    border-radius:12px;
+
+    padding:14px;
+
+    margin-bottom:14px;
+
+}
+
+.chain-box h4{
+
+    color:#FFD700;
+
+    font-size:13px;
+
+    margin-bottom:6px;
+
+}
+
+.chain-box p{
+
+    color:#ffffff;
+
+    font-size:14px;
+
+}
+
+.chain-live{
+
+    display:inline-block;
+
+    padding:6px 14px;
+
+    border-radius:30px;
+
+    background:#28c76f;
+
+    color:white;
+
+    font-size:13px;
+
+    font-weight:700;
+
+}
+
+.contract-address{
+
+    color:#FFD700;
+
+    word-break:break-all;
+
+    font-size:13px;
+
+}
+/* =====================================================
+   ELECTION CARD
+===================================================== */
+
+.election-card{
+
+    background:#1d1d1d;
+
+    border:1px solid rgba(255,215,0,.18);
+
+    border-radius:22px;
+
+    padding:35px;
+
+    margin-bottom:35px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.35);
+
+    transition:.35s;
+
+}
+
+.election-card:hover{
+
+    border-color:#FFD700;
+
+    transform:translateY(-6px);
+
+}
+
+.live-badge{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    background:#28c76f;
+
+    color:white;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.election-card h2{
+
+    color:#FFD700;
+
+    font-size:30px;
+
+    margin-bottom:12px;
+
+}
+
+.election-card p{
+
+    color:#d5d5d5;
+
+    margin-bottom:25px;
+
+}
+
+.enter-election-btn{
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:15px 34px;
+
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#FFD700,#C89B3C);
+
+    color:#111;
+
+    font-weight:700;
+
+    transition:.35s;
+
+}
+
+.enter-election-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 15px 35px rgba(255,215,0,.35);
+
+}
+
+/* =====================================================
+   SECTION TITLE
+===================================================== */
+
+.section-title{
+
+    font-size:32px;
+
+    color:#FFD700;
+
+    margin-bottom:25px;
+
+}
+
+/* =====================================================
+   STATS GRID
+===================================================== */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+    margin-bottom:40px;
+
+}
+
+/* =====================================================
+   STAT CARD
+===================================================== */
+
+.stat-card{
+
+    background:#1d1d1d;
+
+    border:1px solid rgba(255,215,0,.18);
+
+    border-radius:18px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.35);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#FFD700;
+
+    box-shadow:
+    0 18px 35px rgba(255,215,0,.18);
+
+}
+
+.stat-icon{
+
+    font-size:42px;
+
+    color:#FFD700;
+
+    margin-bottom:18px;
+
+}
+
+.stat-card h2{
+
+    color:white;
+
+    font-size:34px;
+
+    margin-bottom:8px;
+
+}
+
+.stat-card p{
+
+    color:#d0d0d0;
+
+    font-size:15px;
+
+}
+/* =====================================================
+   CANDIDATE GRID
+===================================================== */
+
+.candidate-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:25px;
+
+    margin-bottom:40px;
+
+}
+
+/* =====================================================
+   CANDIDATE CARD
+===================================================== */
+
+.candidate-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:#1d1d1d;
+
+    border:1px solid rgba(255,215,0,.18);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.35);
+
+}
+
+.candidate-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#FFD700;
+
+    box-shadow:
+    0 20px 40px rgba(255,215,0,.18);
+
+}
+
+/* Gold line */
+
+.candidate-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:4px;
+
+    background:
+
+    linear-gradient(
+
+    90deg,
+
+    #FFD700,
+
+    #C89B3C,
+
+    #FFD700
+
+    );
+
+    transition:.5s;
+
+}
+
+.candidate-card:hover::before{
+
+    left:0;
+
+}
+
+/* =====================================================
+   CANDIDATE IMAGE
+===================================================== */
+
+.candidate-image{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    margin-bottom:22px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:40px;
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    #FFD700,
+
+    #C89B3C
+
+    );
+
+    color:#111;
+
+    box-shadow:
+
+    0 10px 30px rgba(255,215,0,.35);
+
+}
+
+.candidate-card h2{
+
+    font-size:28px;
+
+    color:#ffffff;
+
+    margin-bottom:10px;
+
+}
+
+/* =====================================================
+   PARTY BADGE
+===================================================== */
+
+.party-badge{
+
+    display:inline-block;
+
+    padding:8px 20px;
+
+    border-radius:30px;
+
+    background:#FFD700;
+
+    color:#111;
+
+    font-weight:700;
+
+    margin:15px 0;
+
+    font-size:14px;
+
+}
+
+/* =====================================================
+   MANIFESTO
+===================================================== */
+
+.candidate-card p{
+
+    color:#d6d6d6;
+
+    line-height:1.8;
+
+    margin-bottom:22px;
+
+}
+
+/* =====================================================
+   VOTE BUTTON
+===================================================== */
+
+.vote-btn{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    #FFD700,
+
+    #C89B3C
+
+    );
+
+    color:#111;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.vote-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+
+    0 15px 30px rgba(255,215,0,.35);
+
+}
+
+.vote-btn:disabled{
+
+    background:#555;
+
+    color:#BBB;
+
+    cursor:not-allowed;
+
+    box-shadow:none;
+
+}
+
+/* =====================================================
+   TRANSACTION CARD
+===================================================== */
+
+.transaction-card{
+
+    background:#1d1d1d;
+
+    border:1px solid rgba(255,215,0,.18);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.35);
+
+}
+
+.transaction-card h2{
+
+    color:#FFD700;
+
+    margin-bottom:18px;
+
+}
+
+.transaction-card p{
+
+    color:#d7d7d7;
+
+    margin-bottom:12px;
+
+}
+
+.transaction-card code{
+
+    display:block;
+
+    margin-top:15px;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    background:#111;
+
+    border:1px solid rgba(255,215,0,.18);
+
+    color:#FFD700;
+
+    word-break:break-all;
+
+    line-height:1.8;
+
+}/* =====================================================
+   LOADING SCREEN
+===================================================== */
+
+.loading-screen{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #050505,
+    #111111,
+    #1a1a1a);
+
+}
+
+.loader{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    border:7px solid rgba(255,255,255,.08);
+
+    border-top:7px solid #FFD700;
+
+    animation:spin 1s linear infinite;
+
+    margin-bottom:25px;
+
+}
+
+.loading-screen h2{
+
+    color:#FFD700;
+
+    font-size:24px;
+
+    font-weight:700;
+
+}
+
+@keyframes spin{
+
+    100%{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#C89B3C;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#FFD700;
+
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:1100px){
+
+.dashboard-top{
+
+grid-template-columns:1fr;
+
+}
+
+.stats-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.dashboard-container{
+
+padding:110px 20px 30px;
+
+}
+
+.dashboard-header{
+
+flex-direction:column;
+
+text-align:center;
+
+gap:20px;
+
+}
+
+.student-card{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.student-avatar{
+
+margin-bottom:15px;
+
+}
+
+.dashboard-header h1{
+
+font-size:28px;
+
+}
+
+.election-card h2{
+
+font-size:24px;
+
+}
+
+.section-title{
+
+font-size:26px;
+
+}
+
+.stats-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.candidate-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.dashboard-container{
+
+padding:100px 15px 20px;
+
+}
+
+.student-card,
+.blockchain-card,
+.election-card,
+.stat-card,
+.transaction-card,
+.candidate-card{
+
+padding:22px;
+
+}
+
+.student-avatar{
+
+width:80px;
+
+height:80px;
+
+font-size:34px;
+
+}
+
+.dashboard-header h1{
+
+font-size:24px;
+
+}
+
+.vote-btn,
+.enter-election-btn{
+
+width:100%;
+
+font-size:15px;
+
+}
+
+}.blockchain-title{
+
+    color:#FFD700;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+}
+.blockchain-text{
+    color:#FFD700 !important;
+    font-size:28px;
+    font-weight:700;
+}
+
+.gold-icon{
+
+    color:#FFD700;
+
+}
+.stat-card{
+
+    background:#1c1c1c;
+
+    border:2px solid #C89B3C;
+
+    border-radius:18px;
+
+    padding:28px;
+
+    text-align:center;
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    border-color:#FFD700;
+
+    transform:translateY(-8px);
+
+    box-shadow:0 12px 25px rgba(255,215,0,.25);
+
+}
+
+.gold-stat-icon{
+
+    color:#FFD700 !important;
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.stat-card h2{
+
+    color:#FFD700;
+
+    font-size:34px;
+
+}
+
+.stat-card p{
+
+    color:#dddddd;
+
+    margin-top:8px;
+
+}

@@ -1,0 +1,69 @@
+.candidate-card{
+
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+    transition:.3s;
+
+}
+
+.candidate-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.candidate-card h2{
+
+    color:#2563eb;
+    margin-bottom:15px;
+
+}
+
+.candidate-card p{
+
+    margin:8px 0;
+    color:#444;
+    line-height:1.6;
+
+}
+
+.vote-btn{
+
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#16a34a;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.vote-btn:hover{
+
+    background:#15803d;
+
+}
+
+.vote-btn:disabled{
+
+    cursor:not-allowed;
+
+}
+
+.voted-btn{
+
+    background:#2563eb !important;
+
+}
+
+.disabled-btn{
+
+    background:#9ca3af !important;
+
+}

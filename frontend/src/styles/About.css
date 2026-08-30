@@ -1,0 +1,315 @@
+/* ==========================================
+   GLOBAL
+========================================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Poppins",sans-serif;
+}
+
+.about-page{
+
+min-height:100vh;
+
+padding:50px;
+
+background:
+radial-gradient(circle at top left,#3c2d00 0%,transparent 35%),
+radial-gradient(circle at bottom right,#2a2100 0%,transparent 35%),
+linear-gradient(135deg,#090909,#111111,#181818);
+
+color:white;
+
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.about-container{
+
+max-width:1300px;
+
+margin:auto;
+
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.about-container h1{
+
+text-align:center;
+
+font-size:46px;
+
+color:#FFD700;
+
+margin-bottom:15px;
+
+font-weight:700;
+
+}
+
+.subtitle{
+
+text-align:center;
+
+font-size:18px;
+
+color:#d6d6d6;
+
+margin-bottom:50px;
+
+}
+
+/* ==========================================
+   GRID
+========================================== */
+
+.about-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+/* ==========================================
+   CARD
+========================================== */
+
+.about-card{
+
+background:#1c1c1c;
+
+border:1px solid rgba(255,215,0,.18);
+
+border-radius:22px;
+
+padding:35px;
+
+text-align:center;
+
+transition:.35s;
+
+box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+/* Gold top line */
+
+.about-card::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-100%;
+
+width:100%;
+
+height:4px;
+
+background:linear-gradient(90deg,#FFD700,#C89B3C);
+
+transition:.5s;
+
+}
+
+.about-card:hover::before{
+
+left:0;
+
+}
+
+.about-card:hover{
+
+transform:translateY(-8px);
+
+border-color:#FFD700;
+
+box-shadow:0 20px 45px rgba(255,215,0,.18);
+
+}
+
+/* ==========================================
+   ICON
+========================================== */
+
+.about-icon{
+
+font-size:60px;
+
+color:#FFD700;
+
+margin-bottom:25px;
+
+}
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.about-card h2{
+
+font-size:25px;
+
+margin-bottom:15px;
+
+color:#FFD700;
+
+}
+
+/* ==========================================
+   TEXT
+========================================== */
+
+.about-card p{
+
+font-size:15px;
+
+line-height:1.8;
+
+color:#d6d6d6;
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#C89B3C;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#FFD700;
+
+}
+
+/* ==========================================
+   TEXT SELECTION
+========================================== */
+
+::selection{
+
+background:#FFD700;
+
+color:#111;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.about-page{
+
+padding:100px 20px 30px;
+
+}
+
+.about-container h1{
+
+font-size:34px;
+
+}
+
+.subtitle{
+
+font-size:15px;
+
+margin-bottom:35px;
+
+}
+
+.about-card{
+
+padding:28px;
+
+}
+
+.about-icon{
+
+font-size:50px;
+
+}
+
+.about-card h2{
+
+font-size:22px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.about-page{
+
+padding:100px 15px 20px;
+
+}
+
+.about-container h1{
+
+font-size:28px;
+
+}
+
+.subtitle{
+
+font-size:14px;
+
+}
+
+.about-card{
+
+padding:22px;
+
+}
+
+.about-icon{
+
+font-size:45px;
+
+}
+
+.about-card h2{
+
+font-size:20px;
+
+}
+
+}
